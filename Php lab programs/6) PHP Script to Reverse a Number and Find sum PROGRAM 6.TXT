@@ -1,0 +1,14 @@
+# PHP Script to Reverse a Number and Find Sum
+Program
+<?php
+$num = 1234;
+$rev = strrev($num);
+$sum = array_sum(str_split($num));
+
+echo "Reverse: $rev <br>";
+echo "Sum of digits: $sum";
+?>
+
+Output
+Reverse: 4321
+Sum of digits: 10

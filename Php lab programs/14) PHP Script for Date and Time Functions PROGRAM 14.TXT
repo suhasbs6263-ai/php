@@ -1,0 +1,56 @@
+# PHP Script for Date and Time Functions
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PHP Date and Time Functions</title>
+</head>
+<body>
+
+<h2>PHP Date and Time Functions</h2>
+
+<?php
+// Set timezone
+date_default_timezone_set("Asia/Kolkata");
+
+// Current date
+echo "<h3>Current Date:</h3>";
+echo date("d-m-Y");
+
+// Current time
+echo "<h3>Current Time:</h3>";
+echo date("h:i:s A");
+
+// Full date and time
+echo "<h3>Full Date and Time:</h3>";
+echo date("d-m-Y h:i:s A");
+
+// Day
+echo "<h3>Current Day:</h3>";
+echo date("l");
+
+// Month
+echo "<h3>Current Month:</h3>";
+echo date("F");
+
+// Year
+echo "<h3>Current Year:</h3>";
+echo date("Y");
+
+// Timestamp
+echo "<h3>Current Timestamp:</h3>";
+echo time();
+
+// mktime() example
+echo "<h3>Using mktime() Function:</h3>";
+echo date("d-m-Y", mktime(0, 0, 0, 12, 25, 2026));
+
+// strtotime() example
+echo "<h3>Using strtotime() Function:</h3>";
+echo date("d-m-Y", strtotime("+10 days"));
+?>
+
+</body>
+</html>
+
+Output

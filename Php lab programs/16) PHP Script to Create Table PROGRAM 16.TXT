@@ -1,0 +1,37 @@
+# PHP Script to Create Table
+<?php
+// Database configuration
+$host = "localhost";
+$username = "root";
+$password = "";
+$database = "sample_db";
+
+// Create connection
+$conn = new mysqli($host, $username, $password, $database);
+
+// Check connection
+if ($conn->connect_error) {
+    die("Connection failed: " . $conn->connect_error);
+}
+
+// SQL query to create table
+$sql = "CREATE TABLE IF NOT EXISTS students (
+    id INT(6) UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    age INT(3),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+)";
+
+// Execute query
+if ($conn->query($sql) === TRUE) {
+    echo "Table 'students' created successfully.";
+} else {
+    echo "Error creating table: " . $conn->error;
+}
+
+// Close connection
+$conn->close();
+?>
+
+Output

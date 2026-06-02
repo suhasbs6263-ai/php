@@ -1,0 +1,14 @@
+# PHP Script to Swap Two Numbers
+Program
+<?php
+$a = 5;
+$b = 10;
+
+$temp = $a;
+$a = $b;
+$b = $temp;
+
+echo "After Swapping: a = $a, b = $b";
+?>
+Output
+After Swapping: a = 10, b = 5

@@ -1,0 +1,13 @@
+#PHP Script to Find Maximum of Three Numbers
+
+Program
+<?php
+$a = 10;
+$b = 25;
+$c = 15;
+
+$max = max($a, $b, $c);
+echo "Maximum number is $max";
+?>
+Output
+Maximum number is 25

@@ -1,0 +1,41 @@
+# PHP Script Using Constructor and Destructor
+Program
+<?php
+ class person {
+   public $name:
+
+// Constructor
+public function _construct($name) {
+ $this -> name =$ name ;
+echo "constructor called. name is set to: " $this -> name . '<br>";
+}
+
+ // Destructor
+public Function _destruct() {
+ echo "destructor called. object for " , $this -> name . 'is destroyed . <br>";
+}
+
+//Method 
+public function greet () {
+ echo "hello , my name is " . $this -> name . "<br>";
+}
+}
+
+// Creating an object
+$p1 = new Person("Alice");
+$p1-> greet();
+
+//Another object 
+$p2 = new person ("Bob");
+$p2 -> greet();
+
+//script ends, destructors will be called automatically
+?>
+
+Output
+constructor called. Name is set to:Alice
+hello, my name is Alice
+constructor called. Name is set to:Bob
+hello, my name is Bob
+Destructor called. object for Bob is destroyed.
+Destructor called. object for Alice is destroyed.
